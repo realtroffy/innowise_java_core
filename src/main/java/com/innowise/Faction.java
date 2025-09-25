@@ -59,6 +59,6 @@ public class Faction implements Runnable {
                 case FEET -> feet++;
             }
         }
-        return Math.min(Math.min(heads, torsos), Math.min(hands, feet));
+        return Math.min(Math.min(heads, torsos), Math.min(hands/2, feet/2));
     }
 }
